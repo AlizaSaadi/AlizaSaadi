@@ -1,7 +1,5 @@
 ![Aliza Saadi — AI Engineering & Data Science](assets/aliza-banner.png)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logoColor=white&logo=linkedin)](https://www.linkedin.com/in/aliza-s-b48078317/)
-
 ## Projects
 
 🔭 A catalog of agentic AI, AI engineering, machine learning, data science, and data engineering projects.
