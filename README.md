@@ -53,6 +53,7 @@
 [![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logoColor=white&logo=apachespark)](https://spark.apache.org/)
 [![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logoColor=white&logo=mongodb)](https://www.mongodb.com/)
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logoColor=white&logo=mysql)](https://www.mysql.com/)
+[![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat&logoColor=white)](https://qdrant.tech/)
 
 [![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat&logoColor=white&logo=d3dotjs)](https://d3js.org/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logoColor=white&logo=html5)](https://developer.mozilla.org/en-US/docs/Web/HTML)
