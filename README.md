@@ -6,42 +6,22 @@
 
 🔭 A catalog of agentic AI, AI engineering, machine learning, data science, and data engineering projects.
 
-### 🤖 Agentic AI
-
 | Project name | Description |
 | --- | --- |
+| [mosaic-eda](https://github.com/AlizaSaadi/mosaic-eda) | A CrewAI crew that cleans, explores, and fact-checks any dataset — tables, text, images, audio, and video. |
+| [LaunchMind-Project](https://github.com/AlizaSaadi/LaunchMind-Project) | Multi-agent marketing automation system coordinating agents over a message bus to open GitHub PRs, post to Slack, and send email, powered by Groq LLMs. |
 | [AI-Research-Assistant](https://github.com/AlizaSaadi/AI-Research-Assistant) | A pipeline that ingests AI/ML literature and surfaces the papers most relevant to a researcher's query. |
-
-### ⚙️ AI Engineering
-
-| Project name | Description |
-| --- | --- |
 | [End-to-End-Evaluation-of-Toxicity-Models-under-Bias-Attack](https://github.com/AlizaSaadi/End-to-End-Evaluation-of-Toxicity-Models-under-Bias-Attack) | A bias-audit pipeline for toxicity classifiers: baseline model, adversarial bias attacks, mitigation, and a guardrail moderation pipeline. |
-
-### 🧠 Machine Learning
-
-| Project name | Description |
-| --- | --- |
 | [Feature-Selection-for-Efficient-DEUB-Based-Network-Intrusion-Detection](https://github.com/AlizaSaadi/Feature-Selection-for-Efficient-DEUB-Based-Network-Intrusion-Detection) | Dynamic Ensemble Undersampling Boosting (DEUB) for imbalanced data, applied to Network Intrusion Detection with F1-scores of 0.99+ at lower training time and model size. |
 | [Deep-Learning-for-Bacteriocin-Classification-Improvements-Implementation](https://github.com/AlizaSaadi/Deep-Learning-for-Bacteriocin-Classification-Improvements-Implementation) | Deep learning improvements on bacteriocin classification, combining k-mer and GRU sequence embeddings with cross-validation. |
 | [Research](https://github.com/AlizaSaadi/Research) | Reproductions of two papers: a PSO-optimized Extreme Learning Machine for network traffic classification, and a DiffusionGuard adversarial defense for diffusion models. |
 | [legal_clause_similarity_bilstm_attention](https://github.com/AlizaSaadi/legal_clause_similarity_bilstm_attention) | Semantic similarity detection between legal clauses using BiLSTM and Attention-based Siamese networks, with full NLP preprocessing and evaluation. |
 | [EmotionDetector_CNN](https://github.com/AlizaSaadi/EmotionDetector_CNN) | Multi-task CNN for facial emotion recognition, combining emotion classification with valence/arousal regression. |
 | [SentimentAnalysis](https://github.com/AlizaSaadi/SentimentAnalysis) | Rule-based sentiment classifier that categorizes reviews as positive, negative, or neutral. |
-
-### 📊 Data Science
-
-| Project name | Description |
-| --- | --- |
 | [ML_ElectricityDemand_Predictor](https://github.com/AlizaSaadi/ML_ElectricityDemand_Predictor) | Flask web app forecasting hourly electricity demand across cities using XGBoost and clustering, with interactive visualizations. |
 | [Frequent_Itemset_Mining](https://github.com/AlizaSaadi/Frequent_Itemset_Mining) | Apriori algorithm implemented as a Hadoop Streaming MapReduce job to mine frequent itemsets and association rules. |
 | [Statistical_LinearRegression](https://github.com/AlizaSaadi/Statistical_LinearRegression) | A from-scratch gradient-descent linear regression model predicting real estate prices. |
 | [VisualizationDashboard_forTBdata](https://github.com/AlizaSaadi/VisualizationDashboard_forTBdata) | Interactive D3.js dashboard with five linked views analyzing global tuberculosis data over time. |
-
-### 🛠️ Data Engineering
-
-| Project name | Description |
-| --- | --- |
 | [BigDataStream_with_DistributedAggregation](https://github.com/AlizaSaadi/BigDataStream_with_DistributedAggregation) | Streams live price data through Kafka into HDFS and computes distributed averages with Hadoop MapReduce. |
 | [RealTime_DataProcessing_Pipeline](https://github.com/AlizaSaadi/RealTime_DataProcessing_Pipeline) | Real-time pipeline streaming MongoDB data through Kafka and Apache Spark for live processing. |
 | [realtime_datawarehouse](https://github.com/AlizaSaadi/realtime_datawarehouse) | Real-time retail data warehouse using a Java mesh-join streaming pipeline into a MySQL star schema. |
