@@ -8,7 +8,7 @@
 
 | Project name | Description |
 | --- | --- |
-| [mosaic-eda](https://github.com/AlizaSaadi/mosaic-eda) | A CrewAI crew that cleans, explores, and fact-checks any dataset — tables, text, images, audio, and video. |
+| [mosaic-eda](https://github.com/AlizaSaadi/mosaic-eda) | A CrewAI crew that cleans, explores, and fact-checks any dataset — tables, text, images, audio, and video. [Try it live](https://lizconquers-mosaic-eda.hf.space). |
 | [LaunchMind-Project](https://github.com/AlizaSaadi/LaunchMind-Project) | Multi-agent marketing automation system coordinating agents over a message bus to open GitHub PRs, post to Slack, and send email, powered by Groq LLMs. |
 | [AI-Research-Assistant](https://github.com/AlizaSaadi/AI-Research-Assistant) | A pipeline that ingests AI/ML literature and surfaces the papers most relevant to a researcher's query. |
 | [End-to-End-Evaluation-of-Toxicity-Models-under-Bias-Attack](https://github.com/AlizaSaadi/End-to-End-Evaluation-of-Toxicity-Models-under-Bias-Attack) | A bias-audit pipeline for toxicity classifiers: baseline model, adversarial bias attacks, mitigation, and a guardrail moderation pipeline. |
@@ -47,6 +47,7 @@
 
 [![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logoColor=white&logo=flask)](https://flask.palletsprojects.com/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logoColor=white&logo=streamlit)](https://streamlit.io/)
+[![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat&logoColor=white&logo=gradio)](https://www.gradio.app/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logoColor=white&logo=opencv)](https://opencv.org/)
 
 [![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=flat&logoColor=white&logo=apachehadoop)](https://hadoop.apache.org/)
