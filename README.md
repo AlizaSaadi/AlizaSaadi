@@ -51,6 +51,7 @@
 [![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=flat&logoColor=white&logo=apachehadoop)](https://hadoop.apache.org/)
 [![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logoColor=white&logo=apachekafka)](https://kafka.apache.org/)
 [![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logoColor=white&logo=apachespark)](https://spark.apache.org/)
+
 [![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logoColor=white&logo=mongodb)](https://www.mongodb.com/)
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logoColor=white&logo=mysql)](https://www.mysql.com/)
 [![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat&logoColor=white)](https://qdrant.tech/)
